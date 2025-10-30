@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<svg width="900" zoomAndPan="disable" viewBox="0 0 675 675.000002" height="900" preserveAspectRatio="xMidYMid meet" version="1.2" baseProfile="tiny-ps" xmlns="http://www.w3.org/2000/svg">
+  <title>bimi-svg-tiny-12-ps</title>
+  <defs/>
+  <g>
+    <path fill="#ffffff" d="M 0.5 0 L 674.5 0 L 674.5 674 L 0.5 674 Z M 0.5 0 " fill-opacity="1" fill-rule="nonzero"/>
+    <path fill="#ffffff" d="M 0.5 0 L 674.5 0 L 674.5 674 L 0.5 674 Z M 0.5 0 " fill-opacity="1" fill-rule="nonzero"/>
+    <g transform="matrix(0.748891, 0, 0, 0.748891, 0.499259, 0.0000199704)"/>
+  </g>
+</svg>
